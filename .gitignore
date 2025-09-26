@@ -1,0 +1,17 @@
+﻿# Dependencies & caches
+node_modules/
+.expo/
+.expo-shared/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# Bundles / build output
+dist/
+build/
+web-build/
+
+# OS/editor junk
+.DS_Store
+Thumbs.db

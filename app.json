@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "cardio-cluely",
+    "slug": "cardio-cluely",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "owner": "",
+    "scheme": "cardiocluely",
+    "newArchEnabled": false,
+    "plugins": [
+      "expo-router"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.example.cardiocluely",
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "This app uses the microphone to record visit audio for transcription."
+      }
+    },
+    "android": {
+      "package": "com.example.cardiocluely",
+      "permissions": ["RECORD_AUDIO"]
+    },
+    "extra": {
+      "eas": {
+        "projectId": "00000000-0000-0000-0000-000000000000"
+      }
+    }
+  }
+}
+
+
